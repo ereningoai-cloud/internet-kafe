@@ -1,4 +1,4 @@
-# İnternet Kafe
+# Fişi Çekme! İnternet Kafe
 
 2000'lerin internet kafelerine nostaljik bir birleştir + boşta kazan (merge + idle) oyunu.
 
